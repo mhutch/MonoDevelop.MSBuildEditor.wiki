@@ -1,12 +1,9 @@
 Welcome to the MonoDevelop.MSBuildEditor wiki!
 
-The wiki is a work in progress. It contains documentation for folks contributing to the extension or creating custom schemas for their own `props`/`targets`.
+The wiki is a work in progress. It contains documentation for folks contributing to the MSBuild Editor extension or creating custom schemas for their own `props`/`targets` files.
 
+**[[Creating a custom schema]]** describes the process of creating a custom `.buildschema.json` sidecar schema file to provide documentation and type information for your own `targets` and `props` files.
 
-*[[Creating a custom schema]]*
+**[[Schema structure]]** describes the structure of the `.buildschema.json` schema file.
 
-Writing a custom schema allows you to to provide documentation and type information for your own `targets` and `props` files as a *sidecar schema*.
-
-*[[Contributing to built-in schemas]]*
-
-The extension contains several built-in schemas that provide schema information for well-known `targets`/`props` files that do not currently ship their own sidecar schemas. In the long term these should be converted into sidecar schemas and maintained and shipped alongside the `targets`/`props` files that they describe.
+**[[Contributing to built-in schemas]]** describes how to contribute to the built-in schemas that ship with the MSBuild Editor extension to provide schema information for well-known `targets`/`props` files that do not currently ship their own sidecar schemas.
