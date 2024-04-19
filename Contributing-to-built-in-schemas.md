@@ -1,5 +1,3 @@
-# Contributing to Built-in Schemas
-
 The MSBuild Editor extension ships with built-in schemas for well-known `targets`/`props` files that do not currently ship their own sidecar schemas. These schemas are maintained in the [`MonoDevelop.MSBuildEditor/Schemas`](https://github.com/mhutch/MonoDevelop.MSBuildEditor/tree/main/MonoDevelop.MSBuild/Schemas) directory.
 
  In the long term the built-in schemas should be converted into sidecar schemas and maintained and shipped alongside the `targets`/`props` files that they describe. However, for now they are necessary for the MSBuild Editor to provide a good IntelliSense and validation experience.
