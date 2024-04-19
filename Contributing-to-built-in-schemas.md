@@ -6,11 +6,13 @@ The MSBuild Editor extension ships with built-in schemas for well-known `targets
 
 To edit a built-in schema, find that schema in the [`MonoDevelop.MSBuildEditor/Schemas`](https://github.com/mhutch/MonoDevelop.MSBuildEditor/tree/main/MonoDevelop.MSBuild/Schemas) directory and open it.
 
-Visual Studio Code is the preferred JSON editor as the repository is configured with a `.vscode/settings.json` file that associates the `.buildschema.json` JSON schema with `*.buildschema.json` files, so you will get IntelliSense and validation without needing to manually associate the schema.
-
-After editing the schema, be sure to run the tests in the `MonoDevelop.MSBuildEditor.Tests` project to ensure that the schema is still valid, otherwise the CI on the pull request will fail.
-
 For details of the `.buildschema.json` schema format, see [[Schema Structure]].
+
+Visual Studio Code is the recommended JSON editor for `.buildschema.json` files, as it provides validation and IntelliSense for JSON pointers, and fully supports `draft-07` schema features. The `MonoDevelop.MSBuildEditor` repository is configured with a `.vscode/settings.json` file that associates the `.buildschema.json` JSON schema with `*.buildschema.json` files, so you will get IntelliSense and validation without needing to manually associate the schema.
+
+However, editing `.buildschema.json` files in Visual Studio is fully supported and is useful for quick edits when working on the MonoDevelop.MSBuild solution. For details, see [Using the JSON Schema](https://github.com/mhutch/MonoDevelop.MSBuildEditor/wiki/Creating-a-custom-schema#json-schema).
+
+After editing `.buildschema.json` files, be sure to run the tests in the `MonoDevelop.MSBuildEditor.Tests` project to ensure that the schemas is valid. If the schemas are not valid, the CI actions on the repository will prevent merging the pull request.
 
 ## Adding a New Built-in Schema
 
